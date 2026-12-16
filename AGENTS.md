@@ -84,8 +84,8 @@
 ## Current state (as of 2026-11-19)
 - Working: version 3.0.0 is released and is the front-page download. Mike ran the 3.0.0 test
   builds on iTach IP2IR (PoE) and WF2IR units and reported it working well.
-- Shared: PR #38 to Bitfocus, opened 2026-10-08, still open with no review. Bitfocus's later
-  update (a dependency bump on 2026-10-30) still merges cleanly with it.
+- Shared: PR #38 to Bitfocus, opened 2026-10-08, merged 2026-11-20. Bitfocus tagged it v3.0.0
+  on 2026-11-21, so this is now the official module.
 - Not tested on real hardware: GC-100 and iTach Flex (they should work by setting the module address).
 - Half-built: nothing.
 - Known bugs: none. Mike reported no problems in services from October to 2026-11-19.

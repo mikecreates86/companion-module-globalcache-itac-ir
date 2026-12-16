@@ -3,6 +3,14 @@
 Running log for whichever tool works on this repo next. Newest entry first.
 Each entry: date, tool, what changed, what is half-finished, what to do next, decisions made.
 
+## 2026-12-09 · Claude Code
+- **What changed:** README now says PR #38 was merged (Nov 20, 2026) and Bitfocus tagged it as
+  v3.0.0 (Nov 21, 2026). No code changes.
+- **Half-finished:** nothing.
+- **Next:** nothing required. The Companion module store should offer 3.0.0 to everyone once
+  Bitfocus publishes it; after that Mike can use the built-in version instead of the imported .tgz.
+- **Decisions:** none.
+
 ## 2026-11-19 · Claude Code (second entry)
 - **What changed:** filled in AGENTS.md with Mike's answers: Companion 5.1.3, no problems in
   services since October, about 10 iTachs with mostly 1 port each. No code changes.
